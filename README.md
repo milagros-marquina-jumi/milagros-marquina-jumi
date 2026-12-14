@@ -39,21 +39,21 @@
  
 I'm a **Software Architect and Senior Full-Stack Engineer** with **7+ years of experience** designing and building enterprise platforms from scratch in **banking, public sector, healthcare and insurance**.
  
-- 🏗️ I lead end-to-end architecture: **hexagonal, microservices, event-driven, CQRS and API Gateway**.
-- ☕ I build with **Java 17/21, Spring Boot, Quarkus, Node.js, Angular, React and TypeScript**.
-- 🤖 I integrate **generative AI** into real products: **AI agents, RAG, LLMs (OpenAI / Azure OpenAI) and MCP servers**.
-- 🔐 I care about **security, observability and quality**: JWT, OAuth2, RBAC, OWASP, SonarQube.
-- 🚀 Founder of **[MIMOTECH AI & Software](https://mimotech.vip)**.
-- 🌎 Based in Lima, Peru · open to **remote** opportunities.
+- I lead end-to-end architecture: **hexagonal, microservices, event-driven, CQRS and API Gateway**.
+- I build with **Java 17/21, Spring Boot, Quarkus, Node.js, Angular, React and TypeScript**.
+- I integrate **generative AI** into real products: **AI agents, RAG, LLMs (OpenAI / Azure OpenAI) and MCP servers**.
+- I care about **security, observability and quality**: JWT, OAuth2, RBAC, OWASP, SonarQube.
+- Founder of **[MIMOTECH AI & Software](https://mimotech.vip)**.
+- Based in Lima, Peru · open to **remote** opportunities.
  
 ## Industries I've worked in
  
-| Industry | What I've built |
+| Industry&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | What I've built |
 |---|---|
-| 🏦 **Banking & Fintech** | Internet and corporate banking, internal engineering platforms, AI assistants for technical teams |
-| 🏛️ **Public sector** | Virtual assistants and high-traffic reactive microservices for citizen services |
-| 🏥 **Healthcare & Pharma** | Clinical systems, ERPs, order management and operations control towers |
-| 🛡️ **Insurance & Enterprise** | Workflow automation, enterprise APIs and integrations |
+| 🏦&nbsp;**Banking&nbsp;&&nbsp;Fintech** | Internet and corporate banking, internal engineering platforms, AI assistants for technical teams |
+| 🏛️&nbsp;**Public&nbsp;sector** | Virtual assistants and high-traffic reactive microservices for citizen services |
+| 🏥&nbsp;**Healthcare&nbsp;&&nbsp;Pharma** | Clinical systems, ERPs, order management and operations control towers |
+| 🛡️&nbsp;**Insurance&nbsp;&&nbsp;Enterprise** | Workflow automation, enterprise APIs and integrations |
  
 ## Main stack
  
